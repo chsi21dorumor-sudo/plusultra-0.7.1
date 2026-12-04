@@ -1,0 +1,686 @@
+{
+ "allforone": {
+  "name": "All For One Costume",
+  "texture": "all_for_one",
+  "head": true,
+  "chest": true,
+  "legs": true,
+  "feet": true,
+  "cmd": 1
+ },
+ "allmight": {
+  "name": "All Might Costume",
+  "texture": "allmight",
+  "head": false,
+  "chest": true,
+  "legs": true,
+  "feet": true,
+  "cmd": 2
+ },
+ "amajiki": {
+  "name": "Suneater's Costume",
+  "texture": "amajiki",
+  "head": true,
+  "chest": true,
+  "legs": true,
+  "feet": false,
+  "cmd": 3
+ },
+ "aoyama": {
+  "name": "Can't Stop Twinkling's Costume",
+  "texture": "aoyama",
+  "head": true,
+  "chest": true,
+  "legs": true,
+  "feet": true,
+  "cmd": 4
+ },
+ "ashido": {
+  "name": "Pinky's Costume",
+  "texture": "ashido",
+  "head": true,
+  "chest": true,
+  "legs": true,
+  "feet": true,
+  "cmd": 5
+ },
+ "bakugo_ver1": {
+  "name": "Dynamight Costume (Ver1)",
+  "texture": "bakugo",
+  "head": true,
+  "chest": true,
+  "legs": true,
+  "feet": true,
+  "cmd": 6
+ },
+ "bakugo_ver2": {
+  "name": "Dynamight Costume (Winter Outfit)",
+  "texture": "bakugo",
+  "head": true,
+  "chest": true,
+  "legs": true,
+  "feet": true,
+  "cmd": 7
+ },
+ "bakugo_ver3": {
+  "name": "Dynamight Costume (Suppressive Heavy Mobile Unit: Strafe Panzer Attached)",
+  "texture": "bakugo",
+  "head": true,
+  "chest": true,
+  "legs": true,
+  "feet": true,
+  "cmd": 8
+ },
+ "cementoss": {
+  "name": "Cementoss's Costume",
+  "texture": "cementoss",
+  "head": false,
+  "chest": true,
+  "legs": true,
+  "feet": true,
+  "cmd": 9
+ },
+ "compress": {
+  "name": "Mr.Compress Costume",
+  "texture": "compress",
+  "head": true,
+  "chest": true,
+  "legs": true,
+  "feet": true,
+  "cmd": 10
+ },
+ "compress_coat": {
+  "name": "Compress Coat Costume",
+  "texture": "compress",
+  "head": false,
+  "chest": true,
+  "legs": true,
+  "feet": true,
+  "cmd": 11
+ },
+ "compress_mask2": {
+  "name": "Compress Mask2 Costume",
+  "texture": "compress",
+  "head": true,
+  "chest": false,
+  "legs": false,
+  "feet": false,
+  "cmd": 12
+ },
+ "compress_mask3": {
+  "name": "Compress Mask3 Costume",
+  "texture": "compress",
+  "head": true,
+  "chest": false,
+  "legs": false,
+  "feet": false,
+  "cmd": 13
+ },
+ "compress_mask4": {
+  "name": "Compress Mask4 Costume",
+  "texture": "compress",
+  "head": true,
+  "chest": false,
+  "legs": false,
+  "feet": false,
+  "cmd": 14
+ },
+ "compress_mask5": {
+  "name": "Compress Mask5 Costume",
+  "texture": "compress",
+  "head": true,
+  "chest": false,
+  "legs": false,
+  "feet": false,
+  "cmd": 15
+ },
+ "compress_mask6": {
+  "name": "Compress Mask6 Costume",
+  "texture": "compress",
+  "head": true,
+  "chest": false,
+  "legs": false,
+  "feet": false,
+  "cmd": 16
+ },
+ "dabi": {
+  "name": "Dabi Costume",
+  "texture": "dabi",
+  "head": false,
+  "chest": true,
+  "legs": true,
+  "feet": true,
+  "cmd": 17
+ },
+ "ectoplasm": {
+  "name": "Ectoplasm's Costume",
+  "texture": "ectoplasm",
+  "head": true,
+  "chest": true,
+  "legs": false,
+  "feet": true,
+  "cmd": 18
+ },
+ "edgeshot": {
+  "name": "Edgeshot's Costume",
+  "texture": "edgeshot",
+  "head": false,
+  "chest": true,
+  "legs": true,
+  "feet": true,
+  "cmd": 19
+ },
+ "endeavor_ver1": {
+  "name": "Endeavor Ver1 Costume",
+  "texture": "endeavor_armor_ver1",
+  "head": false,
+  "chest": true,
+  "legs": true,
+  "feet": true,
+  "cmd": 20
+ },
+ "endeavor_ver1_glow": {
+  "name": "Endeavor Ver1 Glow Costume",
+  "texture": "endeavor_armor_ver1",
+  "head": false,
+  "chest": true,
+  "legs": false,
+  "feet": true,
+  "cmd": 21
+ },
+ "endeavor_ver2": {
+  "name": "Endeavor Ver2 Costume",
+  "texture": "endeavor_armor_ver1",
+  "head": false,
+  "chest": true,
+  "legs": true,
+  "feet": true,
+  "cmd": 22
+ },
+ "eraser": {
+  "name": "Eraser Costume",
+  "texture": "eraser_head",
+  "head": false,
+  "chest": true,
+  "legs": true,
+  "feet": true,
+  "cmd": 23
+ },
+ "exless": {
+  "name": "Exless's Costume",
+  "texture": "exless",
+  "head": true,
+  "chest": true,
+  "legs": true,
+  "feet": true,
+  "cmd": 24
+ },
+ "gentle": {
+  "name": "Gentle Criminal's Costume",
+  "texture": "gentle",
+  "head": false,
+  "chest": true,
+  "legs": true,
+  "feet": true,
+  "cmd": 25
+ },
+ "grantorino": {
+  "name": "Gran Torino Costume",
+  "texture": "grantorino",
+  "head": true,
+  "chest": true,
+  "legs": true,
+  "feet": true,
+  "cmd": 26
+ },
+ "hagakure": {
+  "name": "Hagakure Costume",
+  "texture": "hagakure",
+  "head": false,
+  "chest": true,
+  "legs": false,
+  "feet": true,
+  "cmd": 27
+ },
+ "hatsume": {
+  "name": "Mei Hatsume Costume",
+  "texture": "hatsume",
+  "head": true,
+  "chest": true,
+  "legs": true,
+  "feet": true,
+  "cmd": 28
+ },
+ "hawks": {
+  "name": "Hawks Costume",
+  "texture": "hawks",
+  "head": true,
+  "chest": true,
+  "legs": true,
+  "feet": true,
+  "cmd": 29
+ },
+ "iida": {
+  "name": "Iida Costume",
+  "texture": "iida",
+  "head": true,
+  "chest": true,
+  "legs": true,
+  "feet": true,
+  "cmd": 30
+ },
+ "jeanist": {
+  "name": "Best Jeanist's Costume",
+  "texture": "jeanist",
+  "head": false,
+  "chest": true,
+  "legs": true,
+  "feet": true,
+  "cmd": 31
+ },
+ "jiro": {
+  "name": "Earphone=Jack's Costume",
+  "texture": "jiro",
+  "head": true,
+  "chest": true,
+  "legs": true,
+  "feet": true,
+  "cmd": 32
+ },
+ "kaminari": {
+  "name": "Chargezma's Costume",
+  "texture": "kaminari",
+  "head": true,
+  "chest": true,
+  "legs": true,
+  "feet": true,
+  "cmd": 33
+ },
+ "kaminari_ver2": {
+  "name": "Chargezma's Costume (Ver2)",
+  "texture": "kaminari_2",
+  "head": true,
+  "chest": true,
+  "legs": true,
+  "feet": true,
+  "cmd": 34
+ },
+ "kirishima": {
+  "name": "Kirishima Costume",
+  "texture": "kirishima",
+  "head": true,
+  "chest": true,
+  "legs": true,
+  "feet": true,
+  "cmd": 35
+ },
+ "kurogiri": {
+  "name": "Kurogiri Costume",
+  "texture": "kurogiri",
+  "head": true,
+  "chest": true,
+  "legs": true,
+  "feet": true,
+  "cmd": 36
+ },
+ "lady_nagant": {
+  "name": "Lady Nagant Costume",
+  "texture": "nagant",
+  "head": true,
+  "chest": true,
+  "legs": true,
+  "feet": true,
+  "cmd": 37
+ },
+ "lunch_rush": {
+  "name": "Lunch Rush Costume",
+  "texture": "lunch_rush",
+  "head": true,
+  "chest": true,
+  "legs": true,
+  "feet": true,
+  "cmd": 38
+ },
+ "magune": {
+  "name": "Magne Costume",
+  "texture": "magune",
+  "head": true,
+  "chest": true,
+  "legs": true,
+  "feet": true,
+  "cmd": 39
+ },
+ "midoriya_ver1": {
+  "name": "Deku Costume (Ver1)",
+  "texture": "midoriya_ver1",
+  "head": true,
+  "chest": true,
+  "legs": true,
+  "feet": true,
+  "cmd": 40
+ },
+ "midoriya_ver2": {
+  "name": "Deku Costume(Ver2)",
+  "texture": "midoriya_ver2",
+  "head": false,
+  "chest": true,
+  "legs": true,
+  "feet": true,
+  "cmd": 41
+ },
+ "midoriya_ver3": {
+  "name": "Deku's Costume (Ver.3)",
+  "texture": "midoriya_ver3",
+  "head": true,
+  "chest": true,
+  "legs": true,
+  "feet": true,
+  "cmd": 42
+ },
+ "midoriya_ver4": {
+  "name": "Deku's Costume (Ver.4)",
+  "texture": "midoriya_ver4",
+  "head": false,
+  "chest": true,
+  "legs": true,
+  "feet": true,
+  "cmd": 43
+ },
+ "mineta": {
+  "name": "Mineta Costume",
+  "texture": "mineta",
+  "head": true,
+  "chest": true,
+  "legs": true,
+  "feet": true,
+  "cmd": 44
+ },
+ "mirko": {
+  "name": "Mirko Costume",
+  "texture": "mirko",
+  "head": false,
+  "chest": true,
+  "legs": true,
+  "feet": true,
+  "cmd": 45
+ },
+ "mtlady": {
+  "name": "Mt. Lady Costume",
+  "texture": "mt_lady",
+  "head": true,
+  "chest": true,
+  "legs": true,
+  "feet": true,
+  "cmd": 46
+ },
+ "mummy": {
+  "name": "Mummy Costume",
+  "texture": "mummy",
+  "head": true,
+  "chest": true,
+  "legs": true,
+  "feet": true,
+  "cmd": 47
+ },
+ "muscular": {
+  "name": "Muscular Costume",
+  "texture": "muscular",
+  "head": false,
+  "chest": true,
+  "legs": true,
+  "feet": true,
+  "cmd": 48
+ },
+ "mustard": {
+  "name": "Mustard Costume",
+  "texture": "mustard",
+  "head": true,
+  "chest": true,
+  "legs": true,
+  "feet": true,
+  "cmd": 49
+ },
+ "nine": {
+  "name": "Nine Costume",
+  "texture": "nine",
+  "head": true,
+  "chest": true,
+  "legs": true,
+  "feet": true,
+  "cmd": 50
+ },
+ "overhaul": {
+  "name": "Overhaul Costume",
+  "texture": "overhaul",
+  "head": true,
+  "chest": true,
+  "legs": true,
+  "feet": true,
+  "cmd": 51
+ },
+ "powerloader": {
+  "name": "Power Loader's Costume",
+  "texture": "powerloader",
+  "head": true,
+  "chest": true,
+  "legs": true,
+  "feet": true,
+  "cmd": 52
+ },
+ "presentmic": {
+  "name": "Present Mic Costume",
+  "texture": "presentmic",
+  "head": true,
+  "chest": true,
+  "legs": true,
+  "feet": true,
+  "cmd": 53
+ },
+ "ryukyu": {
+  "name": "Ryukyu's Costume",
+  "texture": "ryukyu",
+  "head": true,
+  "chest": true,
+  "legs": true,
+  "feet": true,
+  "cmd": 54
+ },
+ "shigaraki_ver1": {
+  "name": "Tomura Shigaraki Costume",
+  "texture": "shigaraki",
+  "head": true,
+  "chest": true,
+  "legs": true,
+  "feet": true,
+  "cmd": 55
+ },
+ "shigaraki_ver2": {
+  "name": "Tomura Shigaraki Costume",
+  "texture": "shigaraki_2",
+  "head": true,
+  "chest": true,
+  "legs": true,
+  "feet": true,
+  "cmd": 56
+ },
+ "shigaraki_ver3": {
+  "name": "Tomura Shigaraki Costume",
+  "texture": "shigaraki_2",
+  "head": true,
+  "chest": true,
+  "legs": true,
+  "feet": true,
+  "cmd": 57
+ },
+ "shiozaki": {
+  "name": "Vine's Costume",
+  "texture": "shiozaki",
+  "head": false,
+  "chest": true,
+  "legs": true,
+  "feet": true,
+  "cmd": 58
+ },
+ "shishido": {
+  "name": "Shishido Costume",
+  "texture": "shishido",
+  "head": true,
+  "chest": true,
+  "legs": true,
+  "feet": true,
+  "cmd": 59
+ },
+ "sirnighteye": {
+  "name": "Sir Nighteye Costume",
+  "texture": "sir_nighteye",
+  "head": true,
+  "chest": true,
+  "legs": true,
+  "feet": true,
+  "cmd": 60
+ },
+ "slice": {
+  "name": "Slice Costume",
+  "texture": "slice",
+  "head": true,
+  "chest": true,
+  "legs": true,
+  "feet": true,
+  "cmd": 61
+ },
+ "stain_ver1": {
+  "name": "Stain's Costume (Ver.1)",
+  "texture": "stain_ver1",
+  "head": true,
+  "chest": true,
+  "legs": true,
+  "feet": true,
+  "cmd": 62
+ },
+ "stain_ver2": {
+  "name": "Stain's Costume (Ver.2)",
+  "texture": "stain_ver2",
+  "head": true,
+  "chest": true,
+  "legs": true,
+  "feet": true,
+  "cmd": 63
+ },
+ "star": {
+  "name": "Star and Stripe Costume",
+  "texture": "star",
+  "head": true,
+  "chest": true,
+  "legs": true,
+  "feet": true,
+  "cmd": 64
+ },
+ "thirteen": {
+  "name": "No.13 Costume",
+  "texture": "thirteen",
+  "head": true,
+  "chest": true,
+  "legs": true,
+  "feet": true,
+  "cmd": 65
+ },
+ "todoroki_ver1": {
+  "name": "Shoto Costume (Ver1)",
+  "texture": "todoroki",
+  "head": true,
+  "chest": true,
+  "legs": true,
+  "feet": true,
+  "cmd": 66
+ },
+ "todoroki_ver2": {
+  "name": "Shoto Costume (Ver2)",
+  "texture": "todoroki",
+  "head": false,
+  "chest": true,
+  "legs": true,
+  "feet": true,
+  "cmd": 67
+ },
+ "todoroki_ver3": {
+  "name": "Shoto Costume (Ver3)",
+  "texture": "todoroki",
+  "head": false,
+  "chest": true,
+  "legs": true,
+  "feet": true,
+  "cmd": 68
+ },
+ "toga_ver1": {
+  "name": "Himiko Toga Costume",
+  "texture": "toga",
+  "head": false,
+  "chest": true,
+  "legs": true,
+  "feet": true,
+  "cmd": 69
+ },
+ "toga_ver2": {
+  "name": "Himiko Toga Costume",
+  "texture": "toga",
+  "head": false,
+  "chest": true,
+  "legs": true,
+  "feet": true,
+  "cmd": 70
+ },
+ "toga_ver3": {
+  "name": "Himiko Toga Costume",
+  "texture": "toga",
+  "head": false,
+  "chest": true,
+  "legs": true,
+  "feet": true,
+  "cmd": 71
+ },
+ "togata": {
+  "name": "Lemillion's Costume",
+  "texture": "togata",
+  "head": true,
+  "chest": true,
+  "legs": true,
+  "feet": true,
+  "cmd": 72
+ },
+ "tsuyu": {
+  "name": "Tsuyu Costume",
+  "texture": "costume_tsuyu",
+  "head": true,
+  "chest": true,
+  "legs": true,
+  "feet": true,
+  "cmd": 73
+ },
+ "twice": {
+  "name": "Twice Costume",
+  "texture": "twice",
+  "head": true,
+  "chest": true,
+  "legs": true,
+  "feet": true,
+  "cmd": 74
+ },
+ "uraraka_ver1": {
+  "name": "Uravity Costume",
+  "texture": "uraraka",
+  "head": true,
+  "chest": true,
+  "legs": true,
+  "feet": true,
+  "cmd": 75
+ },
+ "uraraka_ver2": {
+  "name": "Uravity Costume (Ver2)",
+  "texture": "uraraka",
+  "head": true,
+  "chest": true,
+  "legs": true,
+  "feet": true,
+  "cmd": 76
+ }
+}
