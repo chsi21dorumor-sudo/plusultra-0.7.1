@@ -1,0 +1,266 @@
+{
+ "parent": "minecraft:item/generated",
+ "textures": {
+  "layer0": "plusultra:item/costume_mask"
+ },
+ "overrides": [
+  {
+   "predicate": {
+    "custom_model_data": 1
+   },
+   "model": "plusultra:item/costume/allforone_mask"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 3
+   },
+   "model": "plusultra:item/costume/amajiki_mask"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 4
+   },
+   "model": "plusultra:item/costume/aoyama_mask"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 5
+   },
+   "model": "plusultra:item/costume/ashido_mask"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 6
+   },
+   "model": "plusultra:item/costume/bakugo_ver1_mask"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7
+   },
+   "model": "plusultra:item/costume/bakugo_ver2_mask"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 8
+   },
+   "model": "plusultra:item/costume/bakugo_ver3_mask"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 18
+   },
+   "model": "plusultra:item/costume/ectoplasm_mask"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 24
+   },
+   "model": "plusultra:item/costume/exless_mask"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 26
+   },
+   "model": "plusultra:item/costume/grantorino_mask"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 28
+   },
+   "model": "plusultra:item/costume/hatsume_mask"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 29
+   },
+   "model": "plusultra:item/costume/hawks_mask"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 30
+   },
+   "model": "plusultra:item/costume/iida_mask"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 32
+   },
+   "model": "plusultra:item/costume/jiro_mask"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 33
+   },
+   "model": "plusultra:item/costume/kaminari_mask"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 34
+   },
+   "model": "plusultra:item/costume/kaminari_ver2_mask"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 35
+   },
+   "model": "plusultra:item/costume/kirishima_mask"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 36
+   },
+   "model": "plusultra:item/costume/kurogiri_mask"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 38
+   },
+   "model": "plusultra:item/costume/lunch_rush_mask"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 40
+   },
+   "model": "plusultra:item/costume/midoriya_ver1_mask"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 42
+   },
+   "model": "plusultra:item/costume/midoriya_ver3_mask"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 44
+   },
+   "model": "plusultra:item/costume/mineta_mask"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 46
+   },
+   "model": "plusultra:item/costume/mtlady_mask"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 47
+   },
+   "model": "plusultra:item/costume/mummy_mask"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 49
+   },
+   "model": "plusultra:item/costume/mustard_mask"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 50
+   },
+   "model": "plusultra:item/costume/nine_mask"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 51
+   },
+   "model": "plusultra:item/costume/overhaul_mask"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 52
+   },
+   "model": "plusultra:item/costume/powerloader_mask"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 54
+   },
+   "model": "plusultra:item/costume/ryukyu_mask"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 55
+   },
+   "model": "plusultra:item/costume/shigaraki_ver1_mask"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 56
+   },
+   "model": "plusultra:item/costume/shigaraki_ver2_mask"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 57
+   },
+   "model": "plusultra:item/costume/shigaraki_ver3_mask"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 59
+   },
+   "model": "plusultra:item/costume/shishido_mask"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 61
+   },
+   "model": "plusultra:item/costume/slice_mask"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 62
+   },
+   "model": "plusultra:item/costume/stain_ver1_mask"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 63
+   },
+   "model": "plusultra:item/costume/stain_ver2_mask"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 64
+   },
+   "model": "plusultra:item/costume/star_mask"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 65
+   },
+   "model": "plusultra:item/costume/thirteen_mask"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 66
+   },
+   "model": "plusultra:item/costume/todoroki_ver1_mask"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 72
+   },
+   "model": "plusultra:item/costume/togata_mask"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 74
+   },
+   "model": "plusultra:item/costume/twice_mask"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 75
+   },
+   "model": "plusultra:item/costume/uraraka_ver1_mask"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 76
+   },
+   "model": "plusultra:item/costume/uraraka_ver2_mask"
+  }
+ ]
+}

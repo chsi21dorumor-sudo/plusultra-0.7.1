@@ -1,0 +1,428 @@
+{
+ "parent": "minecraft:item/generated",
+ "textures": {
+  "layer0": "plusultra:item/costume_boots"
+ },
+ "overrides": [
+  {
+   "predicate": {
+    "custom_model_data": 1
+   },
+   "model": "plusultra:item/costume/allforone_boots"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 2
+   },
+   "model": "plusultra:item/costume/allmight_boots"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 4
+   },
+   "model": "plusultra:item/costume/aoyama_boots"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 5
+   },
+   "model": "plusultra:item/costume/ashido_boots"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 6
+   },
+   "model": "plusultra:item/costume/bakugo_ver1_boots"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7
+   },
+   "model": "plusultra:item/costume/bakugo_ver2_boots"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 8
+   },
+   "model": "plusultra:item/costume/bakugo_ver3_boots"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 9
+   },
+   "model": "plusultra:item/costume/cementoss_boots"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 10
+   },
+   "model": "plusultra:item/costume/compress_boots"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 11
+   },
+   "model": "plusultra:item/costume/compress_coat_boots"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 17
+   },
+   "model": "plusultra:item/costume/dabi_boots"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 18
+   },
+   "model": "plusultra:item/costume/ectoplasm_boots"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 19
+   },
+   "model": "plusultra:item/costume/edgeshot_boots"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 20
+   },
+   "model": "plusultra:item/costume/endeavor_ver1_boots"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 21
+   },
+   "model": "plusultra:item/costume/endeavor_ver1_glow_boots"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 22
+   },
+   "model": "plusultra:item/costume/endeavor_ver2_boots"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 23
+   },
+   "model": "plusultra:item/costume/eraser_boots"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 24
+   },
+   "model": "plusultra:item/costume/exless_boots"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 25
+   },
+   "model": "plusultra:item/costume/gentle_boots"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 26
+   },
+   "model": "plusultra:item/costume/grantorino_boots"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 27
+   },
+   "model": "plusultra:item/costume/hagakure_boots"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 28
+   },
+   "model": "plusultra:item/costume/hatsume_boots"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 29
+   },
+   "model": "plusultra:item/costume/hawks_boots"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 30
+   },
+   "model": "plusultra:item/costume/iida_boots"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 31
+   },
+   "model": "plusultra:item/costume/jeanist_boots"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 32
+   },
+   "model": "plusultra:item/costume/jiro_boots"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 33
+   },
+   "model": "plusultra:item/costume/kaminari_boots"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 34
+   },
+   "model": "plusultra:item/costume/kaminari_ver2_boots"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 35
+   },
+   "model": "plusultra:item/costume/kirishima_boots"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 36
+   },
+   "model": "plusultra:item/costume/kurogiri_boots"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 37
+   },
+   "model": "plusultra:item/costume/lady_nagant_boots"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 38
+   },
+   "model": "plusultra:item/costume/lunch_rush_boots"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 39
+   },
+   "model": "plusultra:item/costume/magune_boots"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 40
+   },
+   "model": "plusultra:item/costume/midoriya_ver1_boots"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 41
+   },
+   "model": "plusultra:item/costume/midoriya_ver2_boots"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 42
+   },
+   "model": "plusultra:item/costume/midoriya_ver3_boots"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 43
+   },
+   "model": "plusultra:item/costume/midoriya_ver4_boots"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 44
+   },
+   "model": "plusultra:item/costume/mineta_boots"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 45
+   },
+   "model": "plusultra:item/costume/mirko_boots"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 46
+   },
+   "model": "plusultra:item/costume/mtlady_boots"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 47
+   },
+   "model": "plusultra:item/costume/mummy_boots"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 48
+   },
+   "model": "plusultra:item/costume/muscular_boots"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 49
+   },
+   "model": "plusultra:item/costume/mustard_boots"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 50
+   },
+   "model": "plusultra:item/costume/nine_boots"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 51
+   },
+   "model": "plusultra:item/costume/overhaul_boots"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 52
+   },
+   "model": "plusultra:item/costume/powerloader_boots"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 53
+   },
+   "model": "plusultra:item/costume/presentmic_boots"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 54
+   },
+   "model": "plusultra:item/costume/ryukyu_boots"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 55
+   },
+   "model": "plusultra:item/costume/shigaraki_ver1_boots"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 56
+   },
+   "model": "plusultra:item/costume/shigaraki_ver2_boots"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 57
+   },
+   "model": "plusultra:item/costume/shigaraki_ver3_boots"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 58
+   },
+   "model": "plusultra:item/costume/shiozaki_boots"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 59
+   },
+   "model": "plusultra:item/costume/shishido_boots"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 60
+   },
+   "model": "plusultra:item/costume/sirnighteye_boots"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 61
+   },
+   "model": "plusultra:item/costume/slice_boots"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 62
+   },
+   "model": "plusultra:item/costume/stain_ver1_boots"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 63
+   },
+   "model": "plusultra:item/costume/stain_ver2_boots"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 64
+   },
+   "model": "plusultra:item/costume/star_boots"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 65
+   },
+   "model": "plusultra:item/costume/thirteen_boots"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 66
+   },
+   "model": "plusultra:item/costume/todoroki_ver1_boots"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 67
+   },
+   "model": "plusultra:item/costume/todoroki_ver2_boots"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 68
+   },
+   "model": "plusultra:item/costume/todoroki_ver3_boots"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 69
+   },
+   "model": "plusultra:item/costume/toga_ver1_boots"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 70
+   },
+   "model": "plusultra:item/costume/toga_ver2_boots"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 71
+   },
+   "model": "plusultra:item/costume/toga_ver3_boots"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 72
+   },
+   "model": "plusultra:item/costume/togata_boots"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 73
+   },
+   "model": "plusultra:item/costume/tsuyu_boots"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 74
+   },
+   "model": "plusultra:item/costume/twice_boots"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 75
+   },
+   "model": "plusultra:item/costume/uraraka_ver1_boots"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 76
+   },
+   "model": "plusultra:item/costume/uraraka_ver2_boots"
+  }
+ ]
+}

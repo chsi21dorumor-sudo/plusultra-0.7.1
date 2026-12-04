@@ -1,0 +1,434 @@
+{
+ "parent": "minecraft:item/generated",
+ "textures": {
+  "layer0": "plusultra:item/costume_chest"
+ },
+ "overrides": [
+  {
+   "predicate": {
+    "custom_model_data": 1
+   },
+   "model": "plusultra:item/costume/allforone_chest"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 2
+   },
+   "model": "plusultra:item/costume/allmight_chest"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 3
+   },
+   "model": "plusultra:item/costume/amajiki_chest"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 4
+   },
+   "model": "plusultra:item/costume/aoyama_chest"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 5
+   },
+   "model": "plusultra:item/costume/ashido_chest"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 6
+   },
+   "model": "plusultra:item/costume/bakugo_ver1_chest"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7
+   },
+   "model": "plusultra:item/costume/bakugo_ver2_chest"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 8
+   },
+   "model": "plusultra:item/costume/bakugo_ver3_chest"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 9
+   },
+   "model": "plusultra:item/costume/cementoss_chest"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 10
+   },
+   "model": "plusultra:item/costume/compress_chest"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 11
+   },
+   "model": "plusultra:item/costume/compress_coat_chest"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 17
+   },
+   "model": "plusultra:item/costume/dabi_chest"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 18
+   },
+   "model": "plusultra:item/costume/ectoplasm_chest"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 19
+   },
+   "model": "plusultra:item/costume/edgeshot_chest"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 20
+   },
+   "model": "plusultra:item/costume/endeavor_ver1_chest"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 21
+   },
+   "model": "plusultra:item/costume/endeavor_ver1_glow_chest"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 22
+   },
+   "model": "plusultra:item/costume/endeavor_ver2_chest"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 23
+   },
+   "model": "plusultra:item/costume/eraser_chest"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 24
+   },
+   "model": "plusultra:item/costume/exless_chest"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 25
+   },
+   "model": "plusultra:item/costume/gentle_chest"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 26
+   },
+   "model": "plusultra:item/costume/grantorino_chest"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 27
+   },
+   "model": "plusultra:item/costume/hagakure_chest"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 28
+   },
+   "model": "plusultra:item/costume/hatsume_chest"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 29
+   },
+   "model": "plusultra:item/costume/hawks_chest"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 30
+   },
+   "model": "plusultra:item/costume/iida_chest"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 31
+   },
+   "model": "plusultra:item/costume/jeanist_chest"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 32
+   },
+   "model": "plusultra:item/costume/jiro_chest"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 33
+   },
+   "model": "plusultra:item/costume/kaminari_chest"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 34
+   },
+   "model": "plusultra:item/costume/kaminari_ver2_chest"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 35
+   },
+   "model": "plusultra:item/costume/kirishima_chest"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 36
+   },
+   "model": "plusultra:item/costume/kurogiri_chest"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 37
+   },
+   "model": "plusultra:item/costume/lady_nagant_chest"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 38
+   },
+   "model": "plusultra:item/costume/lunch_rush_chest"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 39
+   },
+   "model": "plusultra:item/costume/magune_chest"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 40
+   },
+   "model": "plusultra:item/costume/midoriya_ver1_chest"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 41
+   },
+   "model": "plusultra:item/costume/midoriya_ver2_chest"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 42
+   },
+   "model": "plusultra:item/costume/midoriya_ver3_chest"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 43
+   },
+   "model": "plusultra:item/costume/midoriya_ver4_chest"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 44
+   },
+   "model": "plusultra:item/costume/mineta_chest"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 45
+   },
+   "model": "plusultra:item/costume/mirko_chest"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 46
+   },
+   "model": "plusultra:item/costume/mtlady_chest"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 47
+   },
+   "model": "plusultra:item/costume/mummy_chest"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 48
+   },
+   "model": "plusultra:item/costume/muscular_chest"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 49
+   },
+   "model": "plusultra:item/costume/mustard_chest"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 50
+   },
+   "model": "plusultra:item/costume/nine_chest"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 51
+   },
+   "model": "plusultra:item/costume/overhaul_chest"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 52
+   },
+   "model": "plusultra:item/costume/powerloader_chest"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 53
+   },
+   "model": "plusultra:item/costume/presentmic_chest"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 54
+   },
+   "model": "plusultra:item/costume/ryukyu_chest"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 55
+   },
+   "model": "plusultra:item/costume/shigaraki_ver1_chest"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 56
+   },
+   "model": "plusultra:item/costume/shigaraki_ver2_chest"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 57
+   },
+   "model": "plusultra:item/costume/shigaraki_ver3_chest"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 58
+   },
+   "model": "plusultra:item/costume/shiozaki_chest"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 59
+   },
+   "model": "plusultra:item/costume/shishido_chest"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 60
+   },
+   "model": "plusultra:item/costume/sirnighteye_chest"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 61
+   },
+   "model": "plusultra:item/costume/slice_chest"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 62
+   },
+   "model": "plusultra:item/costume/stain_ver1_chest"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 63
+   },
+   "model": "plusultra:item/costume/stain_ver2_chest"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 64
+   },
+   "model": "plusultra:item/costume/star_chest"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 65
+   },
+   "model": "plusultra:item/costume/thirteen_chest"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 66
+   },
+   "model": "plusultra:item/costume/todoroki_ver1_chest"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 67
+   },
+   "model": "plusultra:item/costume/todoroki_ver2_chest"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 68
+   },
+   "model": "plusultra:item/costume/todoroki_ver3_chest"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 69
+   },
+   "model": "plusultra:item/costume/toga_ver1_chest"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 70
+   },
+   "model": "plusultra:item/costume/toga_ver2_chest"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 71
+   },
+   "model": "plusultra:item/costume/toga_ver3_chest"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 72
+   },
+   "model": "plusultra:item/costume/togata_chest"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 73
+   },
+   "model": "plusultra:item/costume/tsuyu_chest"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 74
+   },
+   "model": "plusultra:item/costume/twice_chest"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 75
+   },
+   "model": "plusultra:item/costume/uraraka_ver1_chest"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 76
+   },
+   "model": "plusultra:item/costume/uraraka_ver2_chest"
+  }
+ ]
+}
